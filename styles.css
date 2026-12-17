@@ -90,3 +90,16 @@ footer {
     width: 100%;
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  body{
+    background-color: hsl(243, 100%, 7%);
+    color: hsl(243, 100%, 97%);
+  }
+
+
+  button {
+    background-color: hsl(243, 70%, 47%);
+    color: hsl(243, 100%, 87%);
+  }
+}
